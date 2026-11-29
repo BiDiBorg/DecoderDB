@@ -1,0 +1,53 @@
+{
+  "id": "0585fcda-5ee8-4b52-a9ef-176ec91752cb",
+  "images": [
+    "8909b429-f55f-4fd5-acdf-146a1ededa10.png"
+  ],
+  "lookupKey": [
+    {
+      "cv": 106,
+      "value": 251
+    },
+    {
+      "cv": 107,
+      "value": 1
+    }
+  ],
+  "functions": [
+    {
+      "index": 0,
+      "name": "Licht",
+      "lockable": true,
+      "icon": "lib:light_off",
+      "iconActive": "lib:light_on"
+    },
+    {
+      "index": 1,
+      "name": "Blinker rechts",
+      "lockable": true,
+      "icon": "lib:indicator-right_off",
+      "iconActive": "lib:indicator-right_on"
+    },
+    {
+      "index": 2,
+      "name": "Blinker links",
+      "lockable": true,
+      "icon": "lib:indicator-left_off",
+      "iconActive": "lib:indicator-left_on"
+    },
+    {
+      "index": 3,
+      "name": "Kabinenlicht",
+      "lockable": true,
+      "icon": "lib:interior-light_off",
+      "iconActive": "lib:interior-light_on"
+    },
+    {
+      "index": 4,
+      "name": "Sirene",
+      "lockable": true,
+      "icon": "lib:siren-light_off",
+      "iconActive": "lib:siren-light_on"
+    }
+  ]
+}

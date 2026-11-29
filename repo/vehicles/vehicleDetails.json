@@ -1,38 +1,19 @@
 {
   "version": {
-    "lastUpdate": "2026-11-27T15:09:15.017Z",
-    "created": "2026-11-27T14:40:48.793Z"
+    "lastUpdate": "2026-11-29T17:33:41.618Z",
+    "created": "2026-11-29T16:04:36.435Z"
   },
   "vehicles": [
     {
-      "id": "441047dd-5af0-4dfc-bf16-4e6af3451aed",
+      "id": "0585fcda-5ee8-4b52-a9ef-176ec91752cb",
       "name": "Schöni",
       "type": "car",
       "gauge": "H0",
-      "length": 160,
+      "length": 120,
       "width": 35,
-      "height": 35,
-      "image": "044147c0-a984-441b-838b-f6e853e44e13.png",
-      "lookupKey": {
-        "cv": 251,
-        "value": 1
-      },
-      "functions": [
-        {
-          "index": 0,
-          "name": "Licht",
-          "lockable": true,
-          "icon": "lightbulb",
-          "iconActive": "lightbulb"
-        },
-        {
-          "index": 1,
-          "name": "Blinker rechts",
-          "lockable": true,
-          "icon": "custom:fe539144-c55e-4595-8eb3-d563ae87209a.png",
-          "iconActive": "custom:92bf8495-99c4-4713-985a-0bf7d9970634.png"
-        }
-      ]
+      "height": 34,
+      "image": "8909b429-f55f-4fd5-acdf-146a1ededa10.png",
+      "functionCount": 5
     }
   ]
 }
