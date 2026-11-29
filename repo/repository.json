@@ -10536,16 +10536,6 @@
       "fileSize": 21484
     },
     {
-      "manufacturerId": 97,
-      "manufacturerExtendedId": 0,
-      "name": "DHL160.jpg",
-      "filename": "DHL160.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/97/images/DHL160.jpg",
-      "lastUpdate": "2025-03-28T23:25:57.000",
-      "sha1": "20bf5941ca75eade52db217ae5ffcac5d7ddfc6e",
-      "fileSize": 11770
-    },
-    {
       "manufacturerId": 131,
       "manufacturerExtendedId": 0,
       "name": "DHL160.jpg",
@@ -10558,12 +10548,12 @@
     {
       "manufacturerId": 97,
       "manufacturerExtendedId": 0,
-      "name": "DHL160.webp",
-      "filename": "DHL160.webp",
-      "link": "https://decoderdb.bidib.org/decoder/97/images/DHL160.webp",
+      "name": "DHL160.jpg",
+      "filename": "DHL160.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/97/images/DHL160.jpg",
       "lastUpdate": "2025-03-28T23:25:57.000",
-      "sha1": "2cb4f8400e73af39df5a9a45de106a8feefe353c",
-      "fileSize": 20290
+      "sha1": "20bf5941ca75eade52db217ae5ffcac5d7ddfc6e",
+      "fileSize": 11770
     },
     {
       "manufacturerId": 131,
@@ -10571,6 +10561,16 @@
       "name": "DHL160.webp",
       "filename": "DHL160.webp",
       "link": "https://decoderdb.bidib.org/decoder/131/images/DHL160.webp",
+      "lastUpdate": "2025-03-28T23:25:57.000",
+      "sha1": "2cb4f8400e73af39df5a9a45de106a8feefe353c",
+      "fileSize": 20290
+    },
+    {
+      "manufacturerId": 97,
+      "manufacturerExtendedId": 0,
+      "name": "DHL160.webp",
+      "filename": "DHL160.webp",
+      "link": "https://decoderdb.bidib.org/decoder/97/images/DHL160.webp",
       "lastUpdate": "2025-03-28T23:25:57.000",
       "sha1": "2cb4f8400e73af39df5a9a45de106a8feefe353c",
       "fileSize": 20290
