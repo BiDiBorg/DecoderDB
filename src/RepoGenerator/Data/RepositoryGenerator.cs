@@ -17,12 +17,12 @@ namespace org.bidib.DecocderDB.RepoGenerator.Data;
 public class RepositoryGenerator(
     IFirmwareRepository firmwareRepository,
     IDecoderRepository decoderRepository,
+    IVehicleRepository vehicleRepository,
     IIoService ioService,
     IJsonService jsonService,
     ILogger<RepositoryGenerator> logger)
     : IRepositoryGenerator
 {
-
     private const string ShortDateFormat = "yyyy-MM-dd";
 
     public void Generate(string outputPath, string baseUri, string repositoryPath)
@@ -43,9 +43,49 @@ public class RepositoryGenerator(
         response.Decoders = decoderInfos;
         response.Images = imageInfos;
         response.Firmware = decFirmwareInfo;
+        var (vehicleInfos, vehicleDetails) = GetVehicleInfos(baseUri);
+        response.Vehicles = vehicleInfos;
 
+        WriteData(outputPath, response, decoderDetails, vehicleDetails);
+    }
 
-        WriteData(outputPath, response, decoderDetails);
+    private (VehicleInfo[] vehicleInfos, VehicleDetails[] vehicleDetails) GetVehicleInfos(string baseUri)
+    {
+        var vehicleInfos = new List<VehicleInfo>();
+        var vehicleDetails = new List<VehicleDetails>();
+
+        foreach (var vehicle in vehicleRepository.Vehicles)
+        {
+            var (sha1, size) = vehicleRepository.GetFileInfo(vehicle);
+
+            var vehicleInfo = new VehicleInfo
+            {
+                Name = vehicle.Name,
+                FileName = vehicle.SourceFile,
+                Link = new Uri($"{baseUri}/vehicles/{vehicle.SourceFile}", UriKind.RelativeOrAbsolute),
+                Sha1 = sha1,
+                FileSize = size
+            };
+
+            vehicleInfos.Add(vehicleInfo);
+
+            var vehicleDetail = new VehicleDetails
+            {
+                Id = vehicle.Id,
+                Name = vehicle.Name,
+                Type = vehicle.Type,
+                Gauge = vehicle.Gauge,
+                Length = vehicle.Length,
+                Width = vehicle.Width,
+                Height = vehicle.Height,
+                Image = vehicle.Images?.FirstOrDefault(),
+                FunctionCount = vehicle.Functions?.Length ?? 0
+            };
+
+            vehicleDetails.Add(vehicleDetail);
+        }
+
+        return ([.. vehicleInfos], [.. vehicleDetails]);
     }
 
     private ManufacturersInfo GetManufacturers(string repoPath, string baseUri)
@@ -54,7 +94,6 @@ public class RepositoryGenerator(
         var info = new ManufacturersInfo
         {
             FileName = fileName,
-
         };
 
         var filePath = ioService.GetPath(repoPath, fileName);
@@ -108,7 +147,8 @@ public class RepositoryGenerator(
         return info;
     }
 
-    private (DecoderInfo[] decoderInfos, DecoderDetails[] decoderDetails, ImageInfo[] imageInfos) GetDecoderInfos(string baseUri)
+    private (DecoderInfo[] decoderInfos, DecoderDetails[] decoderDetails, ImageInfo[] imageInfos) GetDecoderInfos(
+        string baseUri)
     {
         var decoderInfos = new List<DecoderInfo>();
         var decoderDetails = new List<DecoderDetails>();
@@ -178,8 +218,8 @@ public class RepositoryGenerator(
 
 
         return (decoderInfos.OrderBy(x => x.FileName).ToArray(),
-        decoderDetails.OrderBy(x => x.FileName).ToArray(),
-        imageInfos.OrderBy(x => x.Name).ToArray()); 
+            decoderDetails.OrderBy(x => x.FileName).ToArray(),
+            imageInfos.OrderBy(x => x.Name).ToArray());
     }
 
     private DecoderInfo MapDecoderInfo(string baseUri, DecoderDefinition definition, string manufacturerPath)
@@ -236,26 +276,45 @@ public class RepositoryGenerator(
             Version = firmware.Firmware.Version,
             VersionExtension = firmware.Firmware.VersionExtension,
             FileSize = size,
-            Decoder = [.. firmware.Firmware.Decoders.Select(d => new DecoderReference
-            {
-                Name = d.Name,
-                //Type = d.Type,
-                //TypeIds = d.TypeIds
-            })]
+            Decoder =
+            [
+                .. firmware.Firmware.Decoders.Select(d => new DecoderReference
+                {
+                    Name = d.Name,
+                    //Type = d.Type,
+                    //TypeIds = d.TypeIds
+                })
+            ]
         };
         return firmwareInfo;
     }
 
-    private void WriteData(string outputPath, DecoderDbInfo response, DecoderDetails[] decoderDetails)
+    private void WriteData(string outputPath, DecoderDbInfo response, DecoderDetails[] decoderDetails,
+        VehicleDetails[] vehicleDetails)
     {
         outputPath = new DirectoryInfo(string.IsNullOrEmpty(outputPath) ? "." : outputPath).FullName;
-
 
         SaveJsonData(outputPath, response);
 
         SaveDecoderDetails(outputPath, decoderDetails);
 
         SaveFirmwareDetails(outputPath, response);
+
+        SaveVehicleDetails(outputPath, vehicleDetails);
+    }
+
+    private void SaveVehicleDetails(string outputPath, VehicleDetails[] vehicleDetails)
+    {
+        var directory = ioService.GetPath(outputPath, "vehicles");
+        ioService.CreateDirectory(directory);
+        var file = ioService.GetPath(directory, "vehicleDetails.json");
+        if (!jsonService.SaveToFile(vehicleDetails, file))
+        {
+            throw new InvalidDataException($"vehicleDetails.json could not be generated at '{file}'.");
+        }
+
+        logger.LogInformation("vehicleDetails.json info generated at {Path} ({Length})", file,
+            new FileInfo(file).Length);
     }
 
     private void SaveFirmwareDetails(string outputPath, DecoderDbInfo response)
@@ -266,7 +325,8 @@ public class RepositoryGenerator(
         if (jsonService.SaveToFile(response.Firmware, firmwareDetailsOutputFilePath))
         {
             var jsonInfo = new FileInfo(firmwareDetailsOutputFilePath);
-            logger.LogInformation("firmwareDetails.json info generated at {Path} ({Length})", firmwareDetailsOutputFilePath, jsonInfo.Length);
+            logger.LogInformation("firmwareDetails.json info generated at {Path} ({Length})",
+                firmwareDetailsOutputFilePath, jsonInfo.Length);
         }
         else
         {
@@ -282,7 +342,8 @@ public class RepositoryGenerator(
         if (jsonService.SaveToFile(decoderDetails, detailsOutputFilePath))
         {
             var jsonInfo = new FileInfo(detailsOutputFilePath);
-            logger.LogInformation("decoderDetails.json info generated at {Path} ({Length})", detailsOutputFilePath, jsonInfo.Length);
+            logger.LogInformation("decoderDetails.json info generated at {Path} ({Length})", detailsOutputFilePath,
+                jsonInfo.Length);
         }
         else
         {
@@ -297,7 +358,8 @@ public class RepositoryGenerator(
         if (jsonService.SaveToFile(response, json2OutputFilePath))
         {
             var jsonInfo = new FileInfo(json2OutputFilePath);
-            logger.LogInformation("Repository (json) info generated at {Path} ({Length})", json2OutputFilePath, jsonInfo.Length);
+            logger.LogInformation("Repository (json) info generated at {Path} ({Length})", json2OutputFilePath,
+                jsonInfo.Length);
         }
         else
         {

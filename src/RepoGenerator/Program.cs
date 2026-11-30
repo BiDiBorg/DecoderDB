@@ -43,8 +43,11 @@ internal static class Program
 
             var firmwareRepository = new FirmwareRepository(IoService, jsonService, loggerFactory.CreateLogger<FirmwareRepository>());
             firmwareRepository.Reload(config.RepoPath);
+            
+            var vehicleRepository = new VehicleRepository(IoService, jsonService, loggerFactory.CreateLogger<VehicleRepository>());
+            vehicleRepository.Reload(config.RepoPath);
 
-            var generator = new RepositoryGenerator(firmwareRepository, decoderRepository, IoService, jsonService, loggerFactory.CreateLogger<RepositoryGenerator>());
+            var generator = new RepositoryGenerator(firmwareRepository, decoderRepository, vehicleRepository, IoService, jsonService, loggerFactory.CreateLogger<RepositoryGenerator>());
             generator.Generate(config.OutputPath, config.BaseUri, config.RepoPath);
         }
         catch (InvalidDataException e)
