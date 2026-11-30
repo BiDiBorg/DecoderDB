@@ -16,38 +16,101 @@
   "functions": [
     {
       "index": 0,
-      "name": "Licht",
       "lockable": true,
       "icon": "lib:light_off",
-      "iconActive": "lib:light_on"
+      "iconActive": "lib:light_on",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Licht",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Light",
+          "help": null
+        }
+      ]
     },
     {
       "index": 1,
-      "name": "Blinker rechts",
       "lockable": true,
-      "icon": "lib:indicator-right_off",
-      "iconActive": "lib:indicator-right_on"
+      "icon": "lib:indicator-left_off",
+      "iconActive": "lib:indicator-left_on",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Blinker links",
+          "help": null
+        }
+      ]
     },
     {
       "index": 2,
-      "name": "Blinker links",
       "lockable": true,
-      "icon": "lib:indicator-left_off",
-      "iconActive": "lib:indicator-left_on"
+      "icon": "lib:indicator-right_off",
+      "iconActive": "lib:indicator-right_on",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Blinker rechts",
+          "help": null
+        }
+      ]
     },
     {
       "index": 3,
-      "name": "Kabinenlicht",
       "lockable": true,
       "icon": "lib:interior-light_off",
-      "iconActive": "lib:interior-light_on"
+      "iconActive": "lib:interior-light_on",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Innenbeleuchtung",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Cabin light",
+          "help": null
+        }
+      ]
     },
     {
       "index": 4,
-      "name": "Sirene",
       "lockable": true,
       "icon": "lib:siren-light_off",
-      "iconActive": "lib:siren-light_on"
+      "iconActive": "lib:siren-light_on",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Sirene",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Flashlight",
+          "help": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "lockable": true,
+      "icon": "lib:light-front_off",
+      "iconActive": "lib:light-front_on",
+      "descriptions": [
+        {
+          "language": "en",
+          "text": "Front light",
+          "help": null
+        },
+        {
+          "language": "de",
+          "text": "Frontbeleuchtung",
+          "help": null
+        }
+      ]
     }
   ]
 }
