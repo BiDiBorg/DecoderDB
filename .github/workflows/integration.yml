@@ -49,7 +49,7 @@ jobs:
           #stat -c%s ./repo/repository2.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
-          stat -c%s ./repo/firmware/vehicleDetails.json
+          stat -c%s ./repo/vehicles/vehicleDetails.json
       - name: restore output from cache
         id: restore-output
         uses: actions/cache@v6.1.0
@@ -66,7 +66,7 @@ jobs:
           stat -c%s ./repo/repository.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
-          stat -c%s ./repo/firmware/vehicleDetails.json
+          stat -c%s ./repo/vehicles/vehicleDetails.json
       - name: save json to cache
         id: cache-json
         uses: actions/cache@v6.1.0
@@ -75,14 +75,14 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
-            repo/firmware/vehicleDetails.json
+            repo/vehicles/vehicleDetails.json
           key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json') }}
       - name: "show file sizes"
         run: |
           stat -c%s ./repo/repository.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
-          stat -c%s ./repo/firmware/vehicleDetails.json
+          stat -c%s ./repo/vehicles/vehicleDetails.json
       - name: "Upload Artifact"
         uses: actions/upload-artifact@v7.0.1
         with:
@@ -91,7 +91,7 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
-            repo/firmware/vehicleDetails.json
+            repo/vehicles/vehicleDetails.json
         # Commit all changed files back to the repository
       - name: register safe directory
         run: |
@@ -128,15 +128,15 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
-            repo/firmware/vehicleDetails.json
-          key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json') }}
+            repo/vehicles/vehicleDetails.json
+          key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json', '!./repo/vehicles/vehicleDetails.json') }}
           fail-on-cache-miss: true
       - name: "show file sizes"
         run: |
           stat -c%s ./repo/repository.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
-          stat -c%s ./repo/firmware/vehicleDetails.json
+          stat -c%s ./repo/vehicles/vehicleDetails.json
       - name: "upload to FTP"
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
@@ -168,8 +168,8 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
-            repo/firmware/vehicleDetails.json
-          key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json') }}
+            repo/vehicles/vehicleDetails.json
+          key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json', '!./repo/vehicles/vehicleDetails.json') }}
       - name: commit generated
         if: steps.restore-output.outputs.cache-hit == 'true'
         uses: stefanzweifel/git-auto-commit-action@v5
