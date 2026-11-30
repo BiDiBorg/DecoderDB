@@ -38,21 +38,23 @@ public class RepositoryGenerator(
         response.DecoderDetections = GetDecoderDetection(repositoryPath, baseUri);
         response.Manufacturers = GetManufacturers(repositoryPath, baseUri);
 
-        var (decoderInfos, decoderDetails, imageInfos) = GetDecoderInfos(baseUri);
+        var (decoderInfos, decoderDetails, decoderImageInfos) = GetDecoderInfos(baseUri);
         var decFirmwareInfo = GetFirmwareInfo(baseUri);
         response.Decoders = decoderInfos;
-        response.Images = imageInfos;
         response.Firmware = decFirmwareInfo;
-        var (vehicleInfos, vehicleDetails) = GetVehicleInfos(baseUri);
+        var (vehicleInfos, vehicleDetails, vehicleImageInfos) = GetVehicleInfos(baseUri);
         response.Vehicles = vehicleInfos;
+        response.Images = [.. decoderImageInfos, .. vehicleImageInfos];
 
         WriteData(outputPath, response, decoderDetails, vehicleDetails);
     }
 
-    private (VehicleInfo[] vehicleInfos, VehicleDetails[] vehicleDetails) GetVehicleInfos(string baseUri)
+    private (VehicleInfo[] vehicleInfos, VehicleDetails[] vehicleDetails, ImageInfo[] imageInfos) GetVehicleInfos(
+        string baseUri)
     {
         var vehicleInfos = new List<VehicleInfo>();
         var vehicleDetails = new List<VehicleDetails>();
+        var imageInfos = new List<ImageInfo>();
 
         foreach (var vehicle in vehicleRepository.Vehicles)
         {
@@ -83,9 +85,76 @@ public class RepositoryGenerator(
             };
 
             vehicleDetails.Add(vehicleDetail);
+
+            foreach (var image in vehicle.Images ?? [])
+            {
+                var (imgSha1, imgSize) = vehicleRepository.GetImageFileInfo(image);
+
+                var imageInfo = new ImageInfo
+                {
+                    Name = image,
+                    FileName = image,
+                    Link = new Uri($"{baseUri}/vehicles/{vehicle.Id}/{image}",
+                        UriKind.RelativeOrAbsolute),
+                    Sha1 = imgSha1,
+                    FileSize = imgSize,
+                    SourceType = ImageSourceType.Vehicle
+                };
+
+                imageInfos.Add(imageInfo);
+            }
+
+            foreach (var function in vehicle.Functions ?? [])
+            {
+                var icon = GetFunctionImageInfo(function.Icon, baseUri, vehicle.Id);
+                if(icon != null)
+                {
+                    imageInfos.Add(icon);
+                }
+                
+                var iconActive = GetFunctionImageInfo(function.IconActive, baseUri, vehicle.Id);
+                if(iconActive != null)
+                {
+                    imageInfos.Add(iconActive);
+                }
+            }
         }
 
-        return ([.. vehicleInfos], [.. vehicleDetails]);
+        return ([.. vehicleInfos], [.. vehicleDetails], [.. imageInfos]);
+    }
+
+    private ImageInfo GetFunctionImageInfo(string imageName, string baseUri, string vehicleId)
+    {
+        if (string.IsNullOrEmpty(imageName))
+        {
+            return null;
+        }
+
+        var split = imageName.Split(':');
+        if (split.Length != 2)
+        {
+            return null;
+        }
+
+        var (imgSha1, imgSize) = vehicleRepository.GetImageFileInfo(split[1]);
+
+        var imageType = split[0].ToLowerInvariant().Equals("lib", StringComparison.InvariantCultureIgnoreCase)
+            ? ImageSourceType.VehicleFunction
+            : ImageSourceType.Vehicle;
+
+        var link = imageType == ImageSourceType.VehicleFunction
+            ? new Uri($"{baseUri}/vehicles/icons/{split[1]}.svg", UriKind.RelativeOrAbsolute)
+            : new Uri($"{baseUri}/vehicles/{vehicleId}/{split[1]}", UriKind.RelativeOrAbsolute);
+
+        return new ImageInfo
+        {
+            Name = split[1],
+            FileName = imageName,
+            Link = link,
+            Sha1 = imgSha1,
+            FileSize = imgSize,
+            SourceType = imageType
+        };
     }
 
     private ManufacturersInfo GetManufacturers(string repoPath, string baseUri)

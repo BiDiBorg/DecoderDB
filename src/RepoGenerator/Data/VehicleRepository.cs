@@ -14,13 +14,15 @@ public class VehicleRepository(
     ILogger<VehicleRepository> logger) : IVehicleRepository
 {
     private readonly Dictionary<VehicleDefinition, FileInfo> vehicles = new();
+    private readonly Dictionary<string, FileInfo> images = [];
+
 
     public ICollection<VehicleDefinition> Vehicles => vehicles.Keys;
 
-    public void Reload(string configRepoPath)
+    public void Reload(string path)
     {
         vehicles.Clear();
-        LoadVehicles(configRepoPath);
+        LoadVehicles(path);
     }
 
     private void LoadVehicles(string repoPath)
@@ -69,6 +71,44 @@ public class VehicleRepository(
 
         vehicle.SourceFile = ioService.GetFileName(file);
         vehicles.Add(vehicle, new FileInfo(file));
+        
+        foreach (var image in vehicle.Images ?? [])
+        {
+            var directory = ioService.GetDirectory(file);
+            var imagePath = ioService.GetPath(directory, image);
+            images.Add(imagePath, new FileInfo(imagePath));
+        }
+        
+        foreach (var function in vehicle.Functions ?? [])
+        {
+            AddFunctionImage(file, function.Icon);
+            AddFunctionImage(file, function.IconActive);
+        }
+    }
+
+    private void AddFunctionImage(string file, string iconName)
+    {
+        if (string.IsNullOrEmpty(iconName)) return;
+
+        var split = iconName.Split(':');
+        if (split.Length != 2 || images.ContainsKey(split[1]))
+        {
+            return;
+        }
+
+        var directory = ioService.GetDirectory(file);
+        var imagePath = "";
+        if (split[0] == "custom")
+        {
+            imagePath = ioService.GetPath(directory, split[1]);
+        }
+
+        if (split[0] == "lib")
+        {
+            imagePath = ioService.GetPath(directory, "..", "icons", $"{split[1]}.svg");
+        }
+
+        images.Add(split[1], new FileInfo(imagePath));
     }
 
     private static void ValidateVehicle(VehicleDefinition vehicle, string id, string file)
@@ -96,7 +136,7 @@ public class VehicleRepository(
                                                    icon.Length > 4) ||
                                                   (icon.StartsWith("custom:", StringComparison.Ordinal) &&
                                                    icon.Length > 7);
-    
+
     public (string sha1, long size) GetFileInfo(VehicleDefinition decoder)
     {
         FileInfo fileInfo = null;
@@ -113,5 +153,21 @@ public class VehicleRepository(
         var sha1 = ioService.GetSha1(fileInfo.FullName);
         return (sha1, fileInfo.Length);
     }
-    
+
+    public (string sha1, long size) GetImageFileInfo(string imageName)
+    {
+        FileInfo fileInfo = null;
+        if (images.TryGetValue(imageName, out var imageFileInfo))
+        {
+            fileInfo = imageFileInfo;
+        }
+
+        if (fileInfo == null)
+        {
+            return (string.Empty, 0);
+        }
+
+        var sha1 = ioService.GetSha1(fileInfo.FullName);
+        return (sha1, fileInfo.Length);
+    }
 }

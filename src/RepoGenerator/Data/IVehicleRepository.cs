@@ -9,5 +9,7 @@ public interface IVehicleRepository
 
     (string sha1, long size) GetFileInfo(VehicleDefinition decoder);
     
+    (string sha1, long size) GetImageFileInfo(string imageName);
+    
     ICollection<VehicleDefinition> Vehicles { get; }
 }
