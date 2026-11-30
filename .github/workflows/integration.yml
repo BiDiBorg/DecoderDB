@@ -49,6 +49,7 @@ jobs:
           #stat -c%s ./repo/repository2.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
+          stat -c%s ./repo/firmware/vehicleDetails.json
       - name: restore output from cache
         id: restore-output
         uses: actions/cache@v6.1.0
@@ -65,6 +66,7 @@ jobs:
           stat -c%s ./repo/repository.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
+          stat -c%s ./repo/firmware/vehicleDetails.json
       - name: save json to cache
         id: cache-json
         uses: actions/cache@v6.1.0
@@ -73,12 +75,14 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
+            repo/firmware/vehicleDetails.json
           key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json') }}
       - name: "show file sizes"
         run: |
           stat -c%s ./repo/repository.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
+          stat -c%s ./repo/firmware/vehicleDetails.json
       - name: "Upload Artifact"
         uses: actions/upload-artifact@v7.0.1
         with:
@@ -87,6 +91,7 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
+            repo/firmware/vehicleDetails.json
         # Commit all changed files back to the repository
       - name: register safe directory
         run: |
@@ -123,6 +128,7 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
+            repo/firmware/vehicleDetails.json
           key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json') }}
           fail-on-cache-miss: true
       - name: "show file sizes"
@@ -130,6 +136,7 @@ jobs:
           stat -c%s ./repo/repository.json
           stat -c%s ./repo/decoder/decoderDetails.json
           stat -c%s ./repo/firmware/firmwareDetails.json
+          stat -c%s ./repo/firmware/vehicleDetails.json
       - name: "upload to FTP"
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
@@ -161,6 +168,7 @@ jobs:
             repo/repository.json
             repo/decoder/decoderDetails.json
             repo/firmware/firmwareDetails.json
+            repo/firmware/vehicleDetails.json
           key: ${{ runner.os }}-json-${{ hashFiles('./repo/**/*.json', '!./repo/repository.json', '!./repo/decoder/decoderDetails.json',  '!./repo/firmware/firmwareDetails.json') }}
       - name: commit generated
         if: steps.restore-output.outputs.cache-hit == 'true'
