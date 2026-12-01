@@ -54,7 +54,7 @@ public class RepositoryGenerator(
     {
         var vehicleInfos = new List<VehicleInfo>();
         var vehicleDetails = new List<VehicleDetails>();
-        var imageInfos = new List<ImageInfo>();
+        var imageInfos = new Dictionary<string, ImageInfo>();
 
         foreach (var vehicle in vehicleRepository.Vehicles)
         {
@@ -101,26 +101,28 @@ public class RepositoryGenerator(
                     SourceType = ImageSourceType.Vehicle
                 };
 
-                imageInfos.Add(imageInfo);
+                imageInfos.TryAdd(imageInfo.Sha1, imageInfo);
             }
 
             foreach (var function in vehicle.Functions ?? [])
             {
                 var icon = GetFunctionImageInfo(function.Icon, baseUri, vehicle.Id);
-                if(icon != null)
+                if (icon != null)
                 {
-                    imageInfos.Add(icon);
+                    imageInfos.TryAdd(icon.Sha1, icon);
                 }
-                
+
                 var iconActive = GetFunctionImageInfo(function.IconActive, baseUri, vehicle.Id);
-                if(iconActive != null)
+                if (iconActive != null)
                 {
-                    imageInfos.Add(iconActive);
+                    imageInfos.TryAdd(iconActive.Sha1, iconActive);
                 }
             }
         }
 
-        return ([.. vehicleInfos], [.. vehicleDetails], [.. imageInfos]);
+        return ([.. vehicleInfos.OrderBy(x => x.Name)],
+            [.. vehicleDetails.OrderBy(x => x.Name)],
+            [.. imageInfos.Values.OrderBy(x => x.Name)]);
     }
 
     private ImageInfo GetFunctionImageInfo(string imageName, string baseUri, string vehicleId)
@@ -221,7 +223,7 @@ public class RepositoryGenerator(
     {
         var decoderInfos = new List<DecoderInfo>();
         var decoderDetails = new List<DecoderDetails>();
-        var imageInfos = new List<ImageInfo>();
+        var imageInfos = new Dictionary<string, ImageInfo>();
 
         foreach (var definition in decoderRepository.Decoders)
         {
@@ -281,14 +283,14 @@ public class RepositoryGenerator(
                     FileSize = imgSize
                 };
 
-                imageInfos.Add(imageInfo);
+                imageInfos.TryAdd(imageInfo.Sha1, imageInfo);
             }
         }
 
 
-        return (decoderInfos.OrderBy(x => x.FileName).ToArray(),
-            decoderDetails.OrderBy(x => x.FileName).ToArray(),
-            imageInfos.OrderBy(x => x.Name).ToArray());
+        return ([.. decoderInfos.OrderBy(x => x.FileName)],
+            [.. decoderDetails.OrderBy(x => x.FileName)],
+            [.. imageInfos.Values.OrderBy(x => x.Name)]);
     }
 
     private DecoderInfo MapDecoderInfo(string baseUri, DecoderDefinition definition, string manufacturerPath)
