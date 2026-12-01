@@ -75,8 +75,8 @@ public class VehicleRepository(
         foreach (var image in vehicle.Images ?? [])
         {
             var directory = ioService.GetDirectory(file);
-            var imagePath = ioService.GetPath(directory, image);
-            images.Add(imagePath, new FileInfo(imagePath));
+            var imagePath = ioService.GetPath(directory, "images", image);
+            images.Add(image, new FileInfo(imagePath));
         }
         
         foreach (var function in vehicle.Functions ?? [])

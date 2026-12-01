@@ -40,7 +40,7 @@
     </When>
     <When Condition="'$(Configuration)'=='Release' ">
       <ItemGroup>
-        <PackageReference Include="org.bidib.net.decoderdb" Version="1.0.4-dev.10" />
+        <PackageReference Include="org.bidib.net.decoderdb" Version="1.0.4-dev.11" />
       </ItemGroup>
     </When>
   </Choose>

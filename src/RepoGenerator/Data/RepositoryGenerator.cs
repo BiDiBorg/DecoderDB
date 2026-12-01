@@ -60,13 +60,18 @@ public class RepositoryGenerator(
         {
             var (sha1, size) = vehicleRepository.GetFileInfo(vehicle);
 
+            var manufacturerPath = GetManufacturerPath(vehicle.ManufacturerId, vehicle.ManufacturerExtendedId);
+
             var vehicleInfo = new VehicleInfo
             {
                 Name = vehicle.Name,
                 FileName = vehicle.SourceFile,
-                Link = new Uri($"{baseUri}/vehicles/{vehicle.SourceFile}", UriKind.RelativeOrAbsolute),
+                Link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/{vehicle.SourceFile}",
+                    UriKind.RelativeOrAbsolute),
                 Sha1 = sha1,
-                FileSize = size
+                FileSize = size,
+                ManufacturerId = vehicle.ManufacturerId,
+                ManufacturerExtendedId = vehicle.ManufacturerExtendedId,
             };
 
             vehicleInfos.Add(vehicleInfo);
@@ -81,7 +86,9 @@ public class RepositoryGenerator(
                 Width = vehicle.Width,
                 Height = vehicle.Height,
                 Image = vehicle.Images?.FirstOrDefault(),
-                FunctionCount = vehicle.Functions?.Length ?? 0
+                FunctionCount = vehicle.Functions?.Length ?? 0,
+                ManufacturerId = vehicle.ManufacturerId,
+                ManufacturerExtendedId = vehicle.ManufacturerExtendedId,
             };
 
             vehicleDetails.Add(vehicleDetail);
@@ -94,7 +101,7 @@ public class RepositoryGenerator(
                 {
                     Name = image,
                     FileName = image,
-                    Link = new Uri($"{baseUri}/vehicles/{vehicle.Id}/{image}",
+                    Link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/images/{image}",
                         UriKind.RelativeOrAbsolute),
                     Sha1 = imgSha1,
                     FileSize = imgSize,
@@ -106,13 +113,15 @@ public class RepositoryGenerator(
 
             foreach (var function in vehicle.Functions ?? [])
             {
-                var icon = GetFunctionImageInfo(function.Icon, baseUri, vehicle.Id);
+                var icon = GetFunctionImageInfo(function.Icon, baseUri, manufacturerPath, vehicle.ManufacturerId,
+                    vehicle.ManufacturerExtendedId);
                 if (icon != null)
                 {
                     imageInfos.TryAdd(icon.Sha1, icon);
                 }
 
-                var iconActive = GetFunctionImageInfo(function.IconActive, baseUri, vehicle.Id);
+                var iconActive = GetFunctionImageInfo(function.IconActive, baseUri, manufacturerPath,
+                    vehicle.ManufacturerId, vehicle.ManufacturerExtendedId);
                 if (iconActive != null)
                 {
                     imageInfos.TryAdd(iconActive.Sha1, iconActive);
@@ -125,7 +134,8 @@ public class RepositoryGenerator(
             [.. imageInfos.Values.OrderBy(x => x.Name)]);
     }
 
-    private ImageInfo GetFunctionImageInfo(string imageName, string baseUri, string vehicleId)
+    private ImageInfo GetFunctionImageInfo(string imageName, string baseUri, string manufacturerPath,
+        byte manufacturerId, ushort manufacturerExtendedId)
     {
         if (string.IsNullOrEmpty(imageName))
         {
@@ -146,16 +156,18 @@ public class RepositoryGenerator(
 
         var link = imageType == ImageSourceType.VehicleFunction
             ? new Uri($"{baseUri}/vehicles/icons/{split[1]}.svg", UriKind.RelativeOrAbsolute)
-            : new Uri($"{baseUri}/vehicles/{vehicleId}/{split[1]}", UriKind.RelativeOrAbsolute);
+            : new Uri($"{baseUri}/vehicles/{manufacturerPath}/images/{split[1]}", UriKind.RelativeOrAbsolute);
 
         return new ImageInfo
         {
             Name = split[1],
-            FileName = imageName,
+            FileName = split[1],
             Link = link,
             Sha1 = imgSha1,
             FileSize = imgSize,
-            SourceType = imageType
+            SourceType = imageType,
+            ManufacturerId = manufacturerId,
+            ManufacturerExtendedId = manufacturerExtendedId
         };
     }
 
@@ -227,17 +239,12 @@ public class RepositoryGenerator(
 
         foreach (var definition in decoderRepository.Decoders)
         {
-            var manufacturerPath = $"{definition.Decoder.ManufacturerId}";
-            if (definition.Decoder.ManufacturerExtendedId > 0)
-            {
-                manufacturerPath += $"_{definition.Decoder.ManufacturerExtendedId}";
-            }
+            var manufacturerPath = GetManufacturerPath(definition.Decoder.ManufacturerId,
+                definition.Decoder.ManufacturerExtendedId);
 
-            DecoderInfo decoderInfo = MapDecoderInfo(baseUri, definition, manufacturerPath);
+            var decoderInfo = MapDecoderInfo(baseUri, definition, manufacturerPath);
 
             decoderInfos.Add(decoderInfo);
-
-            var fileName = definition.SourceFile;
 
             var details = new DecoderDetails
             {
@@ -293,6 +300,17 @@ public class RepositoryGenerator(
             [.. imageInfos.Values.OrderBy(x => x.Name)]);
     }
 
+    private static string GetManufacturerPath(byte manufacturerId, ushort manufacturerExtendedId)
+    {
+        var manufacturerPath = $"{manufacturerId}";
+        if (manufacturerExtendedId > 0)
+        {
+            manufacturerPath += $"_{manufacturerExtendedId}";
+        }
+
+        return manufacturerPath;
+    }
+
     private DecoderInfo MapDecoderInfo(string baseUri, DecoderDefinition definition, string manufacturerPath)
     {
         var (sha1, size) = decoderRepository.GetFileInfo(definition);
@@ -317,7 +335,7 @@ public class RepositoryGenerator(
 
         foreach (var firmware in firmwareRepository.Firmwares)
         {
-            FirmwareInfo firmwareInfo = MapFirwareInfo(baseUri, firmware);
+            var firmwareInfo = MapFirmwareInfo(baseUri, firmware);
 
             firmwareInfos.Add(firmwareInfo);
         }
@@ -325,15 +343,12 @@ public class RepositoryGenerator(
         return [.. firmwareInfos.OrderBy(x => x.FileName)];
     }
 
-    private FirmwareInfo MapFirwareInfo(string baseUri, FirmwareDefinition firmware)
+    private FirmwareInfo MapFirmwareInfo(string baseUri, FirmwareDefinition firmware)
     {
         var (sha1, size) = firmwareRepository.GetFileInfo(firmware);
 
-        var manufacturerPath = $"{firmware.Firmware.ManufacturerId}";
-        if (firmware.Firmware.ManufacturerExtendedId > 0)
-        {
-            manufacturerPath += $"_{firmware.Firmware.ManufacturerExtendedId}";
-        }
+        var manufacturerPath =
+            GetManufacturerPath(firmware.Firmware.ManufacturerId, firmware.Firmware.ManufacturerExtendedId);
 
         var firmwareInfo = new FirmwareInfo
         {
