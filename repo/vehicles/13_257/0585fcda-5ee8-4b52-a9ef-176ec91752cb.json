@@ -132,5 +132,7 @@
         }
       ]
     }
-  ]
+  ],
+  "manufacturerId": 13,
+  "manufacturerExtendedId": 257
 }
