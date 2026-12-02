@@ -18318,8 +18318,8 @@
       "filename": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
       "link": "https://decoderdb.bidib.org/vehicles/13_257/2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
       "lastUpdate": "0001-01-01T00:00:00",
-      "sha1": "2b2b4072554339e6b5eb36a282e045cba6fa5dee",
-      "fileSize": 751
+      "sha1": "e26678466e998d537fee40d950ae679e880e8fa1",
+      "fileSize": 958
     },
     {
       "manufacturerId": 13,
@@ -18328,8 +18328,8 @@
       "filename": "0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
       "link": "https://decoderdb.bidib.org/vehicles/13_257/0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
       "lastUpdate": "0001-01-01T00:00:00",
-      "sha1": "9a04a60f978803617140a25d5094c84e092b5e2e",
-      "fileSize": 2796
+      "sha1": "321e4c7659edadf844274eaf684cf907e7d64314",
+      "fileSize": 2702
     }
   ]
 }
