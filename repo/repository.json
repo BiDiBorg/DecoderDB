@@ -18158,7 +18158,8 @@
       "fileSize": 89450
     },
     {
-      "manufacturerId": 0,
+      "manufacturerId": 13,
+      "manufacturerExtendedId": 257,
       "name": "8909b429-f55f-4fd5-acdf-146a1ededa10.png",
       "sourceType": "vehicle",
       "filename": "8909b429-f55f-4fd5-acdf-146a1ededa10.png",
@@ -18170,9 +18171,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "indicator-left_off",
+      "name": "indicator-left_off.svg",
       "sourceType": "vehicleFunction",
-      "filename": "indicator-left_off",
+      "filename": "indicator-left_off.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/indicator-left_off.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "56886691cd087d7c3a7b23291d3433107ff03aa0",
@@ -18181,9 +18182,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "indicator-left_on",
+      "name": "indicator-left_on.svg",
       "sourceType": "vehicleFunction",
-      "filename": "indicator-left_on",
+      "filename": "indicator-left_on.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/indicator-left_on.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "7fae7f4bb40a2a58f0b87ce3738ba72aecc9b8d2",
@@ -18192,9 +18193,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "indicator-right_off",
+      "name": "indicator-right_off.svg",
       "sourceType": "vehicleFunction",
-      "filename": "indicator-right_off",
+      "filename": "indicator-right_off.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/indicator-right_off.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "5e1b279a770360550c0bd2e9fa7a2a9c274470ff",
@@ -18203,9 +18204,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "indicator-right_on",
+      "name": "indicator-right_on.svg",
       "sourceType": "vehicleFunction",
-      "filename": "indicator-right_on",
+      "filename": "indicator-right_on.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/indicator-right_on.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "5afe29c8405748734c7cace561e737951a0c60d7",
@@ -18214,9 +18215,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "interior-light_off",
+      "name": "interior-light_off.svg",
       "sourceType": "vehicleFunction",
-      "filename": "interior-light_off",
+      "filename": "interior-light_off.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/interior-light_off.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "886d76212a9f259d68adca26fc662dac256d4079",
@@ -18225,16 +18226,17 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "interior-light_on",
+      "name": "interior-light_on.svg",
       "sourceType": "vehicleFunction",
-      "filename": "interior-light_on",
+      "filename": "interior-light_on.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/interior-light_on.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "328e9428f75a2d59184c5a59b3011f60e148213b",
       "fileSize": 896
     },
     {
-      "manufacturerId": 0,
+      "manufacturerId": 13,
+      "manufacturerExtendedId": 257,
       "name": "Leimgruber.png",
       "sourceType": "vehicle",
       "filename": "Leimgruber.png",
@@ -18246,9 +18248,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "light_off",
+      "name": "light_off.svg",
       "sourceType": "vehicleFunction",
-      "filename": "light_off",
+      "filename": "light_off.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/light_off.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "bcd86f05dbd4ee7c3c6a1b251a020843a3786ed1",
@@ -18257,9 +18259,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "light_on",
+      "name": "light_on.svg",
       "sourceType": "vehicleFunction",
-      "filename": "light_on",
+      "filename": "light_on.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/light_on.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "8aba9b66960900b6717c9b7bdb11e87834df974b",
@@ -18268,9 +18270,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "light-front_off",
+      "name": "light-front_off.svg",
       "sourceType": "vehicleFunction",
-      "filename": "light-front_off",
+      "filename": "light-front_off.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/light-front_off.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "03aea695e1f46f7d79a5393ac0fa750c90acada4",
@@ -18279,9 +18281,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "light-front_on",
+      "name": "light-front_on.svg",
       "sourceType": "vehicleFunction",
-      "filename": "light-front_on",
+      "filename": "light-front_on.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/light-front_on.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "6e4ca0bc718c2750482127b78ea9ef2e3abad844",
@@ -18290,9 +18292,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "siren-light_off",
+      "name": "siren-light_off.svg",
       "sourceType": "vehicleFunction",
-      "filename": "siren-light_off",
+      "filename": "siren-light_off.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/siren-light_off.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "ed09540411dac1e4b435355ac996704dbe8ac84b",
@@ -18301,9 +18303,9 @@
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
-      "name": "siren-light_on",
+      "name": "siren-light_on.svg",
       "sourceType": "vehicleFunction",
-      "filename": "siren-light_on",
+      "filename": "siren-light_on.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/siren-light_on.svg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "b98a59c54204d0733e020d939d063576a411a1fa",
@@ -18318,8 +18320,8 @@
       "filename": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
       "link": "https://decoderdb.bidib.org/vehicles/13_257/2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
       "lastUpdate": "0001-01-01T00:00:00",
-      "sha1": "e26678466e998d537fee40d950ae679e880e8fa1",
-      "fileSize": 958
+      "sha1": "a540f42fee123973236f0474c51fef19d4c52a72",
+      "fileSize": 966
     },
     {
       "manufacturerId": 13,
@@ -18328,8 +18330,8 @@
       "filename": "0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
       "link": "https://decoderdb.bidib.org/vehicles/13_257/0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
       "lastUpdate": "0001-01-01T00:00:00",
-      "sha1": "321e4c7659edadf844274eaf684cf907e7d64314",
-      "fileSize": 2702
+      "sha1": "694f148cba4f329fa96508ec0bc902ca7a39c3c8",
+      "fileSize": 2750
     }
   ]
 }
