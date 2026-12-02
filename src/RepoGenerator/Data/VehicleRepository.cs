@@ -120,7 +120,6 @@ public class VehicleRepository(
             vehicle.Length < 0 || vehicle.Width < 0 || vehicle.Height < 0 ||
             vehicle.Images.Any(string.IsNullOrWhiteSpace) ||
             vehicle.Images.Distinct(StringComparer.Ordinal).Count() != vehicle.Images.Length ||
-            vehicle.LookupKey?.Any(cv => cv == null || cv.Cv is < 1 or > 1024 || cv.Value is < 0 or > 255) == true ||
             vehicle.Functions.Any(f => f == null || f.Index is < 0 or > 28 ||
                                        f.Descriptions.Length == 0 || f.Descriptions.Any(d =>
                                            d == null || string.IsNullOrWhiteSpace(d.Language)) ||

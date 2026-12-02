@@ -89,6 +89,9 @@ public class RepositoryGenerator(
                 FunctionCount = vehicle.Functions?.Length ?? 0,
                 ManufacturerId = vehicle.ManufacturerId,
                 ManufacturerExtendedId = vehicle.ManufacturerExtendedId,
+                LastUpdate = vehicle.Version.LastUpdate,
+                LookupKey = vehicle.LookupKey,
+                FileSize = size
             };
 
             vehicleDetails.Add(vehicleDetail);
