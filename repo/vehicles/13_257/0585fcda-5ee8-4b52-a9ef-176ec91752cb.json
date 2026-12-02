@@ -1,9 +1,11 @@
 {
   "version": {
     "created": "2026-11-30T17:02:38.381Z",
-    "lastUpdate": "2026-12-01T06:02:21.164Z"
+    "lastUpdate": "2026-12-02T09:54:57.574Z"
   },
   "id": "0585fcda-5ee8-4b52-a9ef-176ec91752cb",
+  "manufacturerId": 13,
+  "manufacturerExtendedId": 257,
   "name": "Schöni",
   "type": "car",
   "gauge": "H0",
@@ -13,16 +15,7 @@
   "images": [
     "8909b429-f55f-4fd5-acdf-146a1ededa10.png"
   ],
-  "lookupKey": [
-    {
-      "cv": 106,
-      "value": 251
-    },
-    {
-      "cv": 107,
-      "value": 1
-    }
-  ],
+  "lookupKey": "251;1",
   "functions": [
     {
       "index": 0,
@@ -132,7 +125,5 @@
         }
       ]
     }
-  ],
-  "manufacturerId": 13,
-  "manufacturerExtendedId": 257
+  ]
 }
