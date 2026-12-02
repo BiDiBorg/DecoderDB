@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b",
+    "manufacturerId": 13,
+    "manufacturerExtendedId": 257,
+    "name": "Leimgruber",
+    "type": "car",
+    "gauge": "H0",
+    "length": 176,
+    "width": 33,
+    "height": 34,
+    "lookupKey": "251;4",
+    "image": "Leimgruber.png",
+    "functionCount": 1,
+    "lastUpdate": "2026-12-02T10:05:35.963Z"
+  },
+  {
+    "id": "0585fcda-5ee8-4b52-a9ef-176ec91752cb",
+    "manufacturerId": 13,
+    "manufacturerExtendedId": 257,
+    "name": "Schöni",
+    "type": "car",
+    "gauge": "H0",
+    "length": 120,
+    "width": 35,
+    "height": 35.6,
+    "lookupKey": "251;1",
+    "image": "8909b429-f55f-4fd5-acdf-146a1ededa10.png",
+    "functionCount": 6
+  }
+]
