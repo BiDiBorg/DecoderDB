@@ -20,8 +20,8 @@
     {
       "index": 0,
       "lockable": true,
-      "icon": "lib:light_off",
-      "iconActive": "lib:light_on",
+      "icon": "lib:light_off.svg",
+      "iconActive": "lib:light_on.svg",
       "descriptions": [
         {
           "language": "de",
@@ -38,8 +38,8 @@
     {
       "index": 1,
       "lockable": true,
-      "icon": "lib:indicator-left_off",
-      "iconActive": "lib:indicator-left_on",
+      "icon": "lib:indicator-left_off.svg",
+      "iconActive": "lib:indicator-left_on.svg",
       "descriptions": [
         {
           "language": "de",
@@ -56,8 +56,8 @@
     {
       "index": 2,
       "lockable": true,
-      "icon": "lib:indicator-right_off",
-      "iconActive": "lib:indicator-right_on",
+      "icon": "lib:indicator-right_off.svg",
+      "iconActive": "lib:indicator-right_on.svg",
       "descriptions": [
         {
           "language": "de",
@@ -74,8 +74,8 @@
     {
       "index": 3,
       "lockable": true,
-      "icon": "lib:interior-light_off",
-      "iconActive": "lib:interior-light_on",
+      "icon": "lib:interior-light_off.svg",
+      "iconActive": "lib:interior-light_on.svg",
       "descriptions": [
         {
           "language": "de",
@@ -92,8 +92,8 @@
     {
       "index": 4,
       "lockable": true,
-      "icon": "lib:siren-light_off",
-      "iconActive": "lib:siren-light_on",
+      "icon": "lib:siren-light_off.svg",
+      "iconActive": "lib:siren-light_on.svg",
       "descriptions": [
         {
           "language": "de",
@@ -110,8 +110,8 @@
     {
       "index": 5,
       "lockable": true,
-      "icon": "lib:light-front_off",
-      "iconActive": "lib:light-front_on",
+      "icon": "lib:light-front_off.svg",
+      "iconActive": "lib:light-front_on.svg",
       "descriptions": [
         {
           "language": "en",

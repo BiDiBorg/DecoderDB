@@ -20,8 +20,8 @@
     {
       "index": 0,
       "lockable": true,
-      "icon": "lib:light_off",
-      "iconActive": "lib:light_on",
+      "icon": "lib:light_off.svg",
+      "iconActive": "lib:light_on.svg",
       "descriptions": [
         {
           "language": "de",

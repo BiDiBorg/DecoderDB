@@ -108,7 +108,9 @@ public class RepositoryGenerator(
                         UriKind.RelativeOrAbsolute),
                     Sha1 = imgSha1,
                     FileSize = imgSize,
-                    SourceType = ImageSourceType.Vehicle
+                    SourceType = ImageSourceType.Vehicle,
+                    ManufacturerId = vehicle.ManufacturerId,
+                    ManufacturerExtendedId = vehicle.ManufacturerExtendedId
                 };
 
                 imageInfos.TryAdd(imageInfo.Sha1, imageInfo);
@@ -158,7 +160,7 @@ public class RepositoryGenerator(
             : ImageSourceType.Vehicle;
 
         var link = imageType == ImageSourceType.VehicleFunction
-            ? new Uri($"{baseUri}/vehicles/icons/{split[1]}.svg", UriKind.RelativeOrAbsolute)
+            ? new Uri($"{baseUri}/vehicles/icons/{split[1]}", UriKind.RelativeOrAbsolute)
             : new Uri($"{baseUri}/vehicles/{manufacturerPath}/images/{split[1]}", UriKind.RelativeOrAbsolute);
 
         return new ImageInfo

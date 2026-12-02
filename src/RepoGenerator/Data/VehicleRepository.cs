@@ -105,7 +105,7 @@ public class VehicleRepository(
 
         if (split[0] == "lib")
         {
-            imagePath = ioService.GetPath(directory, "..", "icons", $"{split[1]}.svg");
+            imagePath = ioService.GetPath(directory, "..", "icons", split[1]);
         }
 
         images.Add(split[1], new FileInfo(imagePath));
