@@ -10,10 +10,10 @@
     "width": 33.0,
     "height": 34.0,
     "image": "Leimgruber.png",
-    "functionCount": 1,
+    "functionCount": 6,
     "lookupKey": "251;3",
     "lastUpdate": "2026-12-02T10:22:52",
-    "fileSize": 958
+    "fileSize": 2852
   },
   {
     "manufacturerId": 13,
@@ -26,9 +26,9 @@
     "width": 35.0,
     "height": 35.6,
     "image": "8909b429-f55f-4fd5-acdf-146a1ededa10.png",
-    "functionCount": 6,
+    "functionCount": 8,
     "lookupKey": "251;1",
     "lastUpdate": "2026-12-02T09:54:57",
-    "fileSize": 2702
+    "fileSize": 3451
   }
 ]
