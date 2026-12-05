@@ -1,7 +1,7 @@
 {
   "version": {
     "created": "2026-12-01T12:50:14.357Z",
-    "lastUpdate": "2026-12-02T10:22:52.095Z"
+    "lastUpdate": "2026-12-05T21:15:14.958Z"
   },
   "id": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b",
   "manufacturerId": 13,
@@ -116,12 +116,10 @@
           "help": null
         }
       ]
-     },
+    },
     {
       "index": 8,
       "lockable": false,
-      "icon": null,
-      "iconActive": null,
       "descriptions": [
         {
           "language": "de",
@@ -134,6 +132,6 @@
           "help": null
         }
       ]
-   }
+    }
   ]
 }

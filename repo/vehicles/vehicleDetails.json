@@ -1,19 +1,20 @@
 [
   {
+    "id": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b",
     "manufacturerId": 13,
     "manufacturerExtendedId": 257,
-    "id": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b",
     "name": "Leimgruber",
     "type": "car",
     "gauge": "H0",
-    "length": 176.0,
-    "width": 33.0,
-    "height": 34.0,
+    "length": 176,
+    "width": 33,
+    "height": 34,
+    "lookupKey": "251;3",
     "image": "Leimgruber.png",
     "functionCount": 6,
-    "lookupKey": "251;3",
-    "lastUpdate": "2026-12-02T10:22:52",
-    "fileSize": 2852
+    "lastUpdate": "2026-12-05T21:13:24.677Z",
+    "fileName": "Vehicle_13-257_2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
+    "fileSize": 2806
   },
   {
     "manufacturerId": 13,
@@ -22,8 +23,8 @@
     "name": "Schöni",
     "type": "car",
     "gauge": "H0",
-    "length": 120.0,
-    "width": 35.0,
+    "length": 120,
+    "width": 35,
     "height": 35.6,
     "image": "8909b429-f55f-4fd5-acdf-146a1ededa10.png",
     "functionCount": 8,
