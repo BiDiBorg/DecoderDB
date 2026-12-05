@@ -88,7 +88,7 @@
     "maxVoltage": 21.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_109_P-TUnimat09-4x4-4SE³.json",
-    "link": "https://decoderdb.bidib.org/decoder/109/Decoder_109_P-TUnimat09-4x4-4SE%c2%b3.json",
+    "link": "https://decoderdb.bidib.org/decoder/109/Decoder_109_P-TUnimat09-4x4-4SE³.json",
     "lastUpdate": "2025-03-15T01:09:01",
     "sha1": "02a6974d443b6b0dacb7bab2672430d2e83b8e6b",
     "fileSize": 1122
@@ -4888,7 +4888,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_GOLD+.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLD%2b.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLD+.json",
     "lastUpdate": "2017-06-13T22:25:33",
     "sha1": "6b3e5083fb31d9ac0fb125a824cad07dd9e84d06",
     "fileSize": 1602
@@ -4924,7 +4924,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_GOLDmini+.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLDmini%2b.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLDmini+.json",
     "lastUpdate": "2020-03-23T12:28:10",
     "sha1": "9f701a0451d1560187e83e6c3bb690c0071a040a",
     "fileSize": 621
@@ -5049,7 +5049,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_Silver+.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_Silver%2b.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_Silver+.json",
     "lastUpdate": "2017-12-29T14:08:05",
     "sha1": "e6a914fb9f36ccd0386e402259fbea891cccc6e8",
     "fileSize": 624
@@ -5067,7 +5067,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_SILVER+Next18.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER%2bNext18.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER+Next18.json",
     "lastUpdate": "2020-03-23T12:32:10",
     "sha1": "5828d53c51ebbd5779762ae1a861c1a02234c666",
     "fileSize": 876
@@ -5085,7 +5085,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_SILVER+PluX12.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER%2bPluX12.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER+PluX12.json",
     "lastUpdate": "2020-03-23T12:32:32",
     "sha1": "7ab7144e7a13311f3a81c237ded88cffbf39f2be",
     "fileSize": 639
@@ -5103,7 +5103,7 @@
     "maxVoltage": 24.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_SILVER+PluX22.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER%2bPluX22.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER+PluX22.json",
     "lastUpdate": "2020-03-28T00:14:10",
     "sha1": "a3edea3cdea0fa542ac26bc8c190c0cef26b7873",
     "fileSize": 1473
@@ -5139,7 +5139,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_SILVER21+.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER21%2b.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER21+.json",
     "lastUpdate": "2020-03-23T12:30:40",
     "sha1": "0898e91d1772f68f74c874fd0278bd61bd8d6837",
     "fileSize": 614
@@ -5175,7 +5175,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_SILVERdirekt+.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERdirekt%2b.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERdirekt+.json",
     "lastUpdate": "2020-03-23T12:30:25",
     "sha1": "7b12bdd06b4898e8d1f6d71f55c9a8c00f8b8b90",
     "fileSize": 616
@@ -5211,7 +5211,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_SILVERmini+.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERmini%2b.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERmini+.json",
     "lastUpdate": "2020-03-23T12:31:27",
     "sha1": "ce25b4478b1178de4c61878d5f16145c1ad5d19c",
     "fileSize": 625
@@ -5247,7 +5247,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_STANDARD+.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD%2b.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD+.json",
     "lastUpdate": "2017-05-27T23:43:14",
     "sha1": "9eca92fecca9acd9f46b50e6daf3b645812da178",
     "fileSize": 635
@@ -5265,7 +5265,7 @@
     "maxVoltage": 0.0,
     "functionOutputs": 0.0,
     "filename": "Decoder_99_STANDARD+V2.json",
-    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD%2bV2.json",
+    "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD+V2.json",
     "lastUpdate": "2017-05-27T23:43:02",
     "sha1": "11fbe916475698f8a65ac4c59f117320d0cef1bf",
     "fileSize": 646
