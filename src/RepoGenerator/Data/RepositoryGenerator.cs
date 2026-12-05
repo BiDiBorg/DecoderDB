@@ -10,7 +10,6 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Linq;
-using System.Web;
 using DecoderInfo = org.bidib.Net.DecoderDB.Models.Sync.DecoderInfo;
 
 namespace org.bidib.DecocderDB.RepoGenerator.Data;
@@ -62,7 +61,7 @@ public class RepositoryGenerator(
             var (sha1, size) = vehicleRepository.GetFileInfo(vehicle);
 
             var manufacturerPath = GetManufacturerPath(vehicle.ManufacturerId, vehicle.ManufacturerExtendedId);
-            var link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/{HttpUtility.UrlEncode(vehicle.SourceFile)}",
+            var link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/{Uri.EscapeDataString(vehicle.SourceFile)}",
                                 UriKind.RelativeOrAbsolute);
 
             var vehicleInfo = new VehicleInfo
@@ -109,7 +108,7 @@ public class RepositoryGenerator(
                 {
                     Name = image,
                     FileName = image,
-                    Link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/images/{HttpUtility.UrlEncode(image)}", UriKind.RelativeOrAbsolute),
+                    Link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/images/{Uri.EscapeDataString(image)}", UriKind.RelativeOrAbsolute),
                     Sha1 = imgSha1,
                     FileSize = imgSize,
                     SourceType = ImageSourceType.Vehicle,
@@ -164,8 +163,8 @@ public class RepositoryGenerator(
             : ImageSourceType.Vehicle;
 
         var link = imageType == ImageSourceType.VehicleFunction
-            ? new Uri($"{baseUri}/vehicles/icons/{HttpUtility.UrlEncode(split[1])}", UriKind.RelativeOrAbsolute)
-            : new Uri($"{baseUri}/vehicles/{manufacturerPath}/images/{HttpUtility.UrlEncode(split[1])}", UriKind.RelativeOrAbsolute);
+            ? new Uri($"{baseUri}/vehicles/icons/{Uri.EscapeDataString(split[1])}", UriKind.RelativeOrAbsolute)
+            : new Uri($"{baseUri}/vehicles/{manufacturerPath}/images/{Uri.EscapeDataString(split[1])}", UriKind.RelativeOrAbsolute);
 
         return new ImageInfo
         {
@@ -196,7 +195,7 @@ public class RepositoryGenerator(
 
         var fileInfo = new FileInfo(filePath);
         info.FileSize = fileInfo.Length;
-        info.Link = new Uri($"{baseUri}/{HttpUtility.UrlEncode(fileName)}", UriKind.RelativeOrAbsolute);
+        info.Link = new Uri($"{baseUri}/{Uri.EscapeDataString(fileName)}", UriKind.RelativeOrAbsolute);
         info.Sha1 = ioService.GetSha1(filePath);
 
         var detection = jsonService.LoadFromFile<ManufacturersList>(filePath);
@@ -226,7 +225,7 @@ public class RepositoryGenerator(
 
         var fileInfo = new FileInfo(filePath);
         info.FileSize = fileInfo.Length;
-        info.Link = new Uri($"{baseUri}/{HttpUtility.UrlEncode(fileName)}", UriKind.RelativeOrAbsolute);
+        info.Link = new Uri($"{baseUri}/{Uri.EscapeDataString(fileName)}", UriKind.RelativeOrAbsolute);
         info.Sha1 = ioService.GetSha1(filePath);
 
         var detection = jsonService.LoadFromFile<DecoderDetection>(filePath);
@@ -292,7 +291,7 @@ public class RepositoryGenerator(
                     ManufacturerId = definition.Decoder.ManufacturerId,
                     ManufacturerExtendedId = definition.Decoder.ManufacturerExtendedId,
                     FileName = image.Name,
-                    Link = new Uri($"{baseUri}/decoder/{manufacturerPath}/images/{HttpUtility.UrlEncode(image.Name)}", UriKind.RelativeOrAbsolute),
+                    Link = new Uri($"{baseUri}/decoder/{manufacturerPath}/images/{Uri.EscapeDataString(image.Name)}", UriKind.RelativeOrAbsolute),
                     Sha1 = imgSha1,
                     LastUpdate = image.LastModified,
                     FileSize = imgSize
@@ -329,7 +328,7 @@ public class RepositoryGenerator(
             ManufacturerId = definition.Decoder.ManufacturerId,
             ManufacturerExtendedId = definition.Decoder.ManufacturerExtendedId,
             FileName = definition.SourceFile,
-            Link = new Uri($"{baseUri}/decoder/{manufacturerPath}/{HttpUtility.UrlEncode(definition.SourceFile)}", UriKind.RelativeOrAbsolute),
+            Link = new Uri($"{baseUri}/decoder/{manufacturerPath}/{Uri.EscapeDataString(definition.SourceFile)}", UriKind.RelativeOrAbsolute),
             Sha1 = sha1,
             LastUpdate = definition.Version.LastUpdate,
             Created = definition.Version.Created.ToString(ShortDateFormat, CultureInfo.CurrentCulture),
@@ -363,7 +362,7 @@ public class RepositoryGenerator(
             ManufacturerId = firmware.Firmware.ManufacturerId,
             ManufacturerExtendedId = firmware.Firmware.ManufacturerExtendedId,
             FileName = firmware.SourceFile,
-            Link = new Uri($"{baseUri}/firmware/{manufacturerPath}/{HttpUtility.UrlEncode(firmware.SourceFile)}", UriKind.RelativeOrAbsolute),
+            Link = new Uri($"{baseUri}/firmware/{manufacturerPath}/{Uri.EscapeDataString(firmware.SourceFile)}", UriKind.RelativeOrAbsolute),
             Sha1 = sha1,
             LastUpdate = firmware.Version.LastUpdate,
             Created = firmware.Version.Created.ToString(ShortDateFormat, CultureInfo.CurrentCulture),
