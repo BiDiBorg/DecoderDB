@@ -72,6 +72,7 @@ public class RepositoryGenerator(
                 FileSize = size,
                 ManufacturerId = vehicle.ManufacturerId,
                 ManufacturerExtendedId = vehicle.ManufacturerExtendedId,
+                LastUpdate = vehicle.Version.LastUpdate,
             };
 
             vehicleInfos.Add(vehicleInfo);
