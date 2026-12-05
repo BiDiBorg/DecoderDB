@@ -44,6 +44,96 @@
           "help": null
         }
       ]
-    }
+    },
+    {
+      "index": 1,
+      "lockable": true,
+      "icon": "lib:indicator-left_off.svg",
+      "iconActive": "lib:indicator-left_on.svg",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Blinker links",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Left indicator",
+          "help": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "lockable": true,
+      "icon": "lib:indicator-right_off.svg",
+      "iconActive": "lib:indicator-right_on.svg",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Blinker rechts",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Right indicator",
+          "help": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "lockable": true,
+      "icon": null,
+      "iconActive": null,
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Abstandssteuerung",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Distance control",
+          "help": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "lockable": true,
+      "icon": "lib:interior-light_off.svg",
+      "iconActive": "lib:interior-light_on.svg",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Kabinenbeleuchtung",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Cabin lightning",
+          "help": null
+        }
+      ]
+     },
+    {
+      "index": 8,
+      "lockable": false,
+      "icon": null,
+      "iconActive": null,
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Ausschalten",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Power Off",
+          "help": null
+        }
+      ]
+   }
   ]
 }

@@ -74,17 +74,17 @@
     {
       "index": 3,
       "lockable": true,
-      "icon": "lib:interior-light_off.svg",
-      "iconActive": "lib:interior-light_on.svg",
+      "icon": null,
+      "iconActive": null,
       "descriptions": [
         {
           "language": "de",
-          "text": "Kabinenbeleuchtung",
+          "text": "Abstandssteuerung",
           "help": null
         },
         {
           "language": "en",
-          "text": "Cabin lightning",
+          "text": "Distance control",
           "help": null
         }
       ]
@@ -115,12 +115,48 @@
       "descriptions": [
         {
           "language": "en",
-          "text": "Front light",
+          "text": "Daytime running lights",
           "help": null
         },
         {
           "language": "de",
-          "text": "Frontbeleuchtung",
+          "text": "Tagfahrlicht",
+          "help": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "lockable": true,
+      "icon": "lib:interior-light_off.svg",
+      "iconActive": "lib:interior-light_on.svg",
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Kabinenbeleuchtung",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Cabin lightning",
+          "help": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "lockable": false,
+      "icon": null,
+      "iconActive": null,
+      "descriptions": [
+        {
+          "language": "de",
+          "text": "Ausschalten",
+          "help": null
+        },
+        {
+          "language": "en",
+          "text": "Power Off",
           "help": null
         }
       ]
