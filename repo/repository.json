@@ -77,7 +77,7 @@
       "name": "P & T Unimat 09-4x4/4S E³",
       "created": "2024-03-26",
       "filename": "Decoder_109_P-TUnimat09-4x4-4SE³.json",
-      "link": "https://decoderdb.bidib.org/decoder/109/Decoder_109_P-TUnimat09-4x4-4SE³.json",
+      "link": "https://decoderdb.bidib.org/decoder/109/Decoder_109_P-TUnimat09-4x4-4SE%c2%b3.json",
       "lastUpdate": "2025-03-15T01:09:01",
       "sha1": "02a6974d443b6b0dacb7bab2672430d2e83b8e6b",
       "fileSize": 1122
@@ -3091,7 +3091,7 @@
       "name": "GOLD+",
       "created": "2016-11-01",
       "filename": "Decoder_99_GOLD+.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLD+.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLD%2b.json",
       "lastUpdate": "2017-06-13T22:25:33",
       "sha1": "6b3e5083fb31d9ac0fb125a824cad07dd9e84d06",
       "fileSize": 1602
@@ -3113,7 +3113,7 @@
       "name": "GOLDmini+",
       "created": "2017-01-21",
       "filename": "Decoder_99_GOLDmini+.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLDmini+.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_GOLDmini%2b.json",
       "lastUpdate": "2020-03-23T12:28:10",
       "sha1": "9f701a0451d1560187e83e6c3bb690c0071a040a",
       "fileSize": 621
@@ -3201,7 +3201,7 @@
       "name": "SILVER+",
       "created": "2016-11-09",
       "filename": "Decoder_99_Silver+.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_Silver+.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_Silver%2b.json",
       "lastUpdate": "2017-12-29T14:08:05",
       "sha1": "e6a914fb9f36ccd0386e402259fbea891cccc6e8",
       "fileSize": 624
@@ -3212,7 +3212,7 @@
       "name": "SILVER+Next18",
       "created": "2017-01-21",
       "filename": "Decoder_99_SILVER+Next18.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER+Next18.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER%2bNext18.json",
       "lastUpdate": "2020-03-23T12:32:10",
       "sha1": "5828d53c51ebbd5779762ae1a861c1a02234c666",
       "fileSize": 876
@@ -3223,7 +3223,7 @@
       "name": "SILVER+PluX12",
       "created": "2017-01-21",
       "filename": "Decoder_99_SILVER+PluX12.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER+PluX12.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER%2bPluX12.json",
       "lastUpdate": "2020-03-23T12:32:32",
       "sha1": "7ab7144e7a13311f3a81c237ded88cffbf39f2be",
       "fileSize": 639
@@ -3234,7 +3234,7 @@
       "name": "SILVER+PluX22",
       "created": "2017-12-29",
       "filename": "Decoder_99_SILVER+PluX22.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER+PluX22.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER%2bPluX22.json",
       "lastUpdate": "2020-03-28T00:14:10",
       "sha1": "a3edea3cdea0fa542ac26bc8c190c0cef26b7873",
       "fileSize": 1473
@@ -3256,7 +3256,7 @@
       "name": "SILVER21+",
       "created": "2017-01-21",
       "filename": "Decoder_99_SILVER21+.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER21+.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVER21%2b.json",
       "lastUpdate": "2020-03-23T12:30:40",
       "sha1": "0898e91d1772f68f74c874fd0278bd61bd8d6837",
       "fileSize": 614
@@ -3278,7 +3278,7 @@
       "name": "SILVERdirekt+",
       "created": "2017-01-21",
       "filename": "Decoder_99_SILVERdirekt+.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERdirekt+.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERdirekt%2b.json",
       "lastUpdate": "2020-03-23T12:30:25",
       "sha1": "7b12bdd06b4898e8d1f6d71f55c9a8c00f8b8b90",
       "fileSize": 616
@@ -3300,7 +3300,7 @@
       "name": "SILVERmini+",
       "created": "2017-01-21",
       "filename": "Decoder_99_SILVERmini+.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERmini+.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_SILVERmini%2b.json",
       "lastUpdate": "2020-03-23T12:31:27",
       "sha1": "ce25b4478b1178de4c61878d5f16145c1ad5d19c",
       "fileSize": 625
@@ -3322,7 +3322,7 @@
       "name": "STANDARD+",
       "created": "2017-01-21",
       "filename": "Decoder_99_STANDARD+.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD+.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD%2b.json",
       "lastUpdate": "2017-05-27T23:43:14",
       "sha1": "9eca92fecca9acd9f46b50e6daf3b645812da178",
       "fileSize": 635
@@ -3333,7 +3333,7 @@
       "name": "STANDARD+ V2",
       "created": "2017-01-21",
       "filename": "Decoder_99_STANDARD+V2.json",
-      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD+V2.json",
+      "link": "https://decoderdb.bidib.org/decoder/99/Decoder_99_STANDARD%2bV2.json",
       "lastUpdate": "2017-05-27T23:43:02",
       "sha1": "11fbe916475698f8a65ac4c59f117320d0cef1bf",
       "fileSize": 646
@@ -5006,7 +5006,7 @@
         }
       ],
       "filename": "Firmware_145_MN Decoder.json",
-      "link": "https://decoderdb.bidib.org/firmware/145/Firmware_145_MN Decoder.json",
+      "link": "https://decoderdb.bidib.org/firmware/145/Firmware_145_MN+Decoder.json",
       "lastUpdate": "2026-01-20T06:19:37",
       "sha1": "3716db4de30813e24d4a13d194f9873dd85b0655",
       "fileSize": 132953
@@ -5047,7 +5047,7 @@
         }
       ],
       "filename": "Firmware_145_MS Decoder.json",
-      "link": "https://decoderdb.bidib.org/firmware/145/Firmware_145_MS Decoder.json",
+      "link": "https://decoderdb.bidib.org/firmware/145/Firmware_145_MS+Decoder.json",
       "lastUpdate": "2026-01-19T17:45:40",
       "sha1": "f57e697203a4571c2ff49de1a93985170a624674",
       "fileSize": 125712
@@ -5132,7 +5132,7 @@
         }
       ],
       "filename": "Firmware_145_MX Decoder.json",
-      "link": "https://decoderdb.bidib.org/firmware/145/Firmware_145_MX Decoder.json",
+      "link": "https://decoderdb.bidib.org/firmware/145/Firmware_145_MX+Decoder.json",
       "lastUpdate": "2025-10-25T20:46:48",
       "sha1": "f2c7b5b4cd09e79b05b34242ac9d41fa2392db90",
       "fileSize": 123258
@@ -11310,7 +11310,7 @@
       "name": "LD-G-31 plus-2.jpg",
       "sourceType": "decoder",
       "filename": "LD-G-31 plus-2.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-31 plus-2.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-31+plus-2.jpg",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "67372c93ccc5e7a4f093fd5977d7a8dc5cc93c42",
       "fileSize": 33616
@@ -11321,7 +11321,7 @@
       "name": "LD-G-31 plus-2.webp",
       "sourceType": "decoder",
       "filename": "LD-G-31 plus-2.webp",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-31 plus-2.webp",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-31+plus-2.webp",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "f7ec11a4b3a468bed002a65d2095fff3bb64ea7d",
       "fileSize": 15240
@@ -11332,7 +11332,7 @@
       "name": "LD-G-33 plus-1.jpg",
       "sourceType": "decoder",
       "filename": "LD-G-33 plus-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33 plus-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33+plus-1.jpg",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "ba6db13715e6faad104b0e5d71e7c1dd5786c1ff",
       "fileSize": 83335
@@ -11343,7 +11343,7 @@
       "name": "LD-G-33 plus-1.webp",
       "sourceType": "decoder",
       "filename": "LD-G-33 plus-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33 plus-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33+plus-1.webp",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "d8b3953d5810c9cafd8824a81c31274d3b579a44",
       "fileSize": 33546
@@ -11354,7 +11354,7 @@
       "name": "LD-G-33 plus-2.jpg",
       "sourceType": "decoder",
       "filename": "LD-G-33 plus-2.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33 plus-2.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33+plus-2.jpg",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "1f18fcbc1f49504bc863b639790360df0f417dc0",
       "fileSize": 70078
@@ -11365,7 +11365,7 @@
       "name": "LD-G-33 plus-2.webp",
       "sourceType": "decoder",
       "filename": "LD-G-33 plus-2.webp",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33 plus-2.webp",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-33+plus-2.webp",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "f5e21765af8247931206c4f04ff639799ae624f9",
       "fileSize": 28512
@@ -11376,7 +11376,7 @@
       "name": "LD-G-34 plus-1.jpg",
       "sourceType": "decoder",
       "filename": "LD-G-34 plus-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34 plus-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34+plus-1.jpg",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "982cc05eb7f746a9a11e13ff24a9ef482619126f",
       "fileSize": 84510
@@ -11387,7 +11387,7 @@
       "name": "LD-G-34 plus-1.webp",
       "sourceType": "decoder",
       "filename": "LD-G-34 plus-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34 plus-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34+plus-1.webp",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "54b675d44bd256b01a1ade7954bfc79ea180d2d8",
       "fileSize": 32872
@@ -11398,7 +11398,7 @@
       "name": "LD-G-34 plus-2.jpg",
       "sourceType": "decoder",
       "filename": "LD-G-34 plus-2.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34 plus-2.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34+plus-2.jpg",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "b84672495b9a758b18d019dbed2efa0ed433ed02",
       "fileSize": 83050
@@ -11409,7 +11409,7 @@
       "name": "LD-G-34 plus-2.webp",
       "sourceType": "decoder",
       "filename": "LD-G-34 plus-2.webp",
-      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34 plus-2.webp",
+      "link": "https://decoderdb.bidib.org/decoder/62/images/LD-G-34+plus-2.webp",
       "lastUpdate": "2020-03-22T11:06:06",
       "sha1": "44ad57c98293600b45898646b864fe10f2c15ac5",
       "fileSize": 30332
@@ -11618,7 +11618,7 @@
       "name": "LGB 55020-1.jpg",
       "sourceType": "decoder",
       "filename": "LGB 55020-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB 55020-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+55020-1.jpg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "2145143858b28d7cb672e8168f2b61319f768ecb",
       "fileSize": 13424
@@ -11629,7 +11629,7 @@
       "name": "LGB 55020-1.webp",
       "sourceType": "decoder",
       "filename": "LGB 55020-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB 55020-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+55020-1.webp",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "7a359c6c913b028c276f5385fa4e7b7aa91523d5",
       "fileSize": 11046
@@ -11640,7 +11640,7 @@
       "name": "LGB 55021-1.jpg",
       "sourceType": "decoder",
       "filename": "LGB 55021-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB 55021-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+55021-1.jpg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "ab3818416b13dd80c3e00af581d9a6e2924f53d5",
       "fileSize": 11285
@@ -11651,7 +11651,7 @@
       "name": "LGB 55021-1.webp",
       "sourceType": "decoder",
       "filename": "LGB 55021-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB 55021-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+55021-1.webp",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "47d142614bb91585ebafc918504c746cbabb994e",
       "fileSize": 10318
@@ -11662,7 +11662,7 @@
       "name": "LGB MZS Kleinlok-1.jpg",
       "sourceType": "decoder",
       "filename": "LGB MZS Kleinlok-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB MZS Kleinlok-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+MZS+Kleinlok-1.jpg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "1bb746a49c2d479570078bfdbd61b860b9afaeb3",
       "fileSize": 24336
@@ -11673,7 +11673,7 @@
       "name": "LGB MZS Kleinlok-1.webp",
       "sourceType": "decoder",
       "filename": "LGB MZS Kleinlok-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB MZS Kleinlok-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+MZS+Kleinlok-1.webp",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "8d01f550916338207f6af55f7ef7bcea5c01ca82",
       "fileSize": 30878
@@ -11684,7 +11684,7 @@
       "name": "LGB onBoard Decoder 1.5A-1.jpg",
       "sourceType": "decoder",
       "filename": "LGB onBoard Decoder 1.5A-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB onBoard Decoder 1.5A-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+onBoard+Decoder+1.5A-1.jpg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "b12b7146a942190cf997bc8d5eb47955a3ca8aaa",
       "fileSize": 25440
@@ -11695,7 +11695,7 @@
       "name": "LGB onBoard Decoder 1.5A-1.webp",
       "sourceType": "decoder",
       "filename": "LGB onBoard Decoder 1.5A-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB onBoard Decoder 1.5A-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+onBoard+Decoder+1.5A-1.webp",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "a3f7f5efc6bfc8a42dad8245c273603b332fa5e8",
       "fileSize": 41532
@@ -11706,7 +11706,7 @@
       "name": "LGB onBoard Decoder 3A-1.jpg",
       "sourceType": "decoder",
       "filename": "LGB onBoard Decoder 3A-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB onBoard Decoder 3A-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+onBoard+Decoder+3A-1.jpg",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "6938d20149385c228f208acf93b83281b1fd8caf",
       "fileSize": 25213
@@ -11717,7 +11717,7 @@
       "name": "LGB onBoard Decoder 3A-1.webp",
       "sourceType": "decoder",
       "filename": "LGB onBoard Decoder 3A-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB onBoard Decoder 3A-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/123/images/LGB+onBoard+Decoder+3A-1.webp",
       "lastUpdate": "0001-01-01T00:00:00",
       "sha1": "6d3ea0a78b97b1d1e8c79fe9d5b6b3fed0f1a55b",
       "fileSize": 50334
@@ -15479,7 +15479,7 @@
       "name": "MX621- Aufsicht.jpg",
       "sourceType": "decoder",
       "filename": "MX621- Aufsicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX621- Aufsicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX621-+Aufsicht.jpg",
       "lastUpdate": "2026-10-03T12:43:34",
       "sha1": "ad614ed2e38636c4b58d03aa7ac079d04c123d28",
       "fileSize": 463725
@@ -15490,7 +15490,7 @@
       "name": "MX621- Aufsicht.webp",
       "sourceType": "decoder",
       "filename": "MX621- Aufsicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX621- Aufsicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX621-+Aufsicht.webp",
       "lastUpdate": "2026-10-03T12:43:01",
       "sha1": "80ef84364cfd9801f237c3aac822ca1b3463ca7b",
       "fileSize": 193452
@@ -15523,7 +15523,7 @@
       "name": "MX622N revB-1.jpg",
       "sourceType": "decoder",
       "filename": "MX622N revB-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N revB-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N+revB-1.jpg",
       "lastUpdate": "2026-10-03T12:45:33",
       "sha1": "ab50440e27a3103069c0f176805b2b085f3b4c0e",
       "fileSize": 170522
@@ -15534,7 +15534,7 @@
       "name": "MX622N revB-1.webp",
       "sourceType": "decoder",
       "filename": "MX622N revB-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N revB-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N+revB-1.webp",
       "lastUpdate": "2026-10-03T12:45:58",
       "sha1": "9b1b3fbee1d4f2227d1c0bf425d7a3c79d16d920",
       "fileSize": 156422
@@ -15545,7 +15545,7 @@
       "name": "MX622N revB-2.jpg",
       "sourceType": "decoder",
       "filename": "MX622N revB-2.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N revB-2.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N+revB-2.jpg",
       "lastUpdate": "2026-10-03T12:45:33",
       "sha1": "8a3a0fcc7e37910bd0eeca19231189865c2ee220",
       "fileSize": 166633
@@ -15556,7 +15556,7 @@
       "name": "MX622N revB-2.webp",
       "sourceType": "decoder",
       "filename": "MX622N revB-2.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N revB-2.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX622N+revB-2.webp",
       "lastUpdate": "2026-10-03T12:46:00",
       "sha1": "80744c5e5b5a2042cb618c259799c9fe25694032",
       "fileSize": 152040
@@ -15743,7 +15743,7 @@
       "name": "MX631D-Schrägansicht.jpg",
       "sourceType": "decoder",
       "filename": "MX631D-Schrägansicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX631D-Schrägansicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX631D-Schr%c3%a4gansicht.jpg",
       "lastUpdate": "2026-10-10T15:43:15",
       "sha1": "ebc58e274695933fc2d5825f84870db562749b11",
       "fileSize": 231195
@@ -15754,7 +15754,7 @@
       "name": "MX631D-Schrägansicht.webp",
       "sourceType": "decoder",
       "filename": "MX631D-Schrägansicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX631D-Schrägansicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX631D-Schr%c3%a4gansicht.webp",
       "lastUpdate": "2026-10-10T15:43:15",
       "sha1": "92586b6b8207b821113dfe6a68e0d4a19718539c",
       "fileSize": 185808
@@ -15787,7 +15787,7 @@
       "name": "MX632D Schrägsicht.jpg",
       "sourceType": "decoder",
       "filename": "MX632D Schrägsicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX632D Schrägsicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX632D+Schr%c3%a4gsicht.jpg",
       "lastUpdate": "2026-10-10T15:50:30",
       "sha1": "7c359668a003cf2c296266f8fca12bdf7432089c",
       "fileSize": 121961
@@ -15798,7 +15798,7 @@
       "name": "MX632D Schrägsicht.webp",
       "sourceType": "decoder",
       "filename": "MX632D Schrägsicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX632D Schrägsicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX632D+Schr%c3%a4gsicht.webp",
       "lastUpdate": "2026-10-10T15:50:30",
       "sha1": "8d0ff22b26cdab8591668179601a2ec81f95f8d6",
       "fileSize": 93900
@@ -15985,7 +15985,7 @@
       "name": "MX640-Schrägansicht.jpg",
       "sourceType": "decoder",
       "filename": "MX640-Schrägansicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX640-Schrägansicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX640-Schr%c3%a4gansicht.jpg",
       "lastUpdate": "2026-10-10T16:13:42",
       "sha1": "366d03599fc1ce22af36f8367bddec10a2c9f753",
       "fileSize": 178790
@@ -15996,7 +15996,7 @@
       "name": "MX640-Schrägansicht.webp",
       "sourceType": "decoder",
       "filename": "MX640-Schrägansicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX640-Schrägansicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX640-Schr%c3%a4gansicht.webp",
       "lastUpdate": "2026-10-10T16:13:42",
       "sha1": "85eb811a6bb78ac172baa2602ec57504fafb314c",
       "fileSize": 185042
@@ -16007,7 +16007,7 @@
       "name": "MX642D-Schrägansicht.jpg",
       "sourceType": "decoder",
       "filename": "MX642D-Schrägansicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX642D-Schrägansicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX642D-Schr%c3%a4gansicht.jpg",
       "lastUpdate": "2026-10-10T16:15:37",
       "sha1": "f7f7bd72ba549d56754c8b61ac05848c05cfc864",
       "fileSize": 200205
@@ -16018,7 +16018,7 @@
       "name": "MX642D-Schrägansicht.webp",
       "sourceType": "decoder",
       "filename": "MX642D-Schrägansicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX642D-Schrägansicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX642D-Schr%c3%a4gansicht.webp",
       "lastUpdate": "2026-10-10T16:15:30",
       "sha1": "95898df0cc4708453fddc963db2a4c8492ee8363",
       "fileSize": 199738
@@ -16051,7 +16051,7 @@
       "name": "MX643P16-Schrägsicht.jpg",
       "sourceType": "decoder",
       "filename": "MX643P16-Schrägsicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P16-Schrägsicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P16-Schr%c3%a4gsicht.jpg",
       "lastUpdate": "2026-10-10T16:18:14",
       "sha1": "1a7f4be6bc65e2e0e551a807a80f690160c79bf1",
       "fileSize": 157600
@@ -16062,7 +16062,7 @@
       "name": "MX643P16-Schrägsicht.webp",
       "sourceType": "decoder",
       "filename": "MX643P16-Schrägsicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P16-Schrägsicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P16-Schr%c3%a4gsicht.webp",
       "lastUpdate": "2026-10-10T16:18:14",
       "sha1": "2bb899ede34ccc1022f4d5d823919d9004cd2eef",
       "fileSize": 187656
@@ -16095,7 +16095,7 @@
       "name": "MX643P22-Schrägsicht.jpg",
       "sourceType": "decoder",
       "filename": "MX643P22-Schrägsicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P22-Schrägsicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P22-Schr%c3%a4gsicht.jpg",
       "lastUpdate": "2026-10-10T16:18:14",
       "sha1": "82a61e21340a33414e7d5e660a1d7ebe1c688e3b",
       "fileSize": 154760
@@ -16106,7 +16106,7 @@
       "name": "MX643P22-Schrägsicht.webp",
       "sourceType": "decoder",
       "filename": "MX643P22-Schrägsicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P22-Schrägsicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX643P22-Schr%c3%a4gsicht.webp",
       "lastUpdate": "2026-10-10T16:18:14",
       "sha1": "971b838489a15c58dcd770f95d11b3d43ac3be61",
       "fileSize": 185480
@@ -16381,7 +16381,7 @@
       "name": "MX646W-Schrägansicht.jpg",
       "sourceType": "decoder",
       "filename": "MX646W-Schrägansicht.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX646W-Schrägansicht.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX646W-Schr%c3%a4gansicht.jpg",
       "lastUpdate": "2026-10-10T16:30:09",
       "sha1": "49cab5a401901a8cb2da7f79c9a238d429044015",
       "fileSize": 152098
@@ -16392,7 +16392,7 @@
       "name": "MX646W-Schrägansicht.webp",
       "sourceType": "decoder",
       "filename": "MX646W-Schrägansicht.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX646W-Schrägansicht.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX646W-Schr%c3%a4gansicht.webp",
       "lastUpdate": "2026-10-10T16:30:05",
       "sha1": "ca78000fe9012d36cd0d67d9f7ca521b45a7986c",
       "fileSize": 162406
@@ -16557,7 +16557,7 @@
       "name": "MX658 Rev.B-1.jpg",
       "sourceType": "decoder",
       "filename": "MX658 Rev.B-1.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658 Rev.B-1.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658+Rev.B-1.jpg",
       "lastUpdate": "2026-10-10T16:39:11",
       "sha1": "6293986ef52b86d868177d3f389c9332f912573c",
       "fileSize": 175632
@@ -16568,7 +16568,7 @@
       "name": "MX658 Rev.B-1.webp",
       "sourceType": "decoder",
       "filename": "MX658 Rev.B-1.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658 Rev.B-1.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658+Rev.B-1.webp",
       "lastUpdate": "2026-10-10T16:39:11",
       "sha1": "bb5c85e9451cfb95daeed3ce3256a4f85feda9bf",
       "fileSize": 141670
@@ -16579,7 +16579,7 @@
       "name": "MX658 Rev.B-2.jpg",
       "sourceType": "decoder",
       "filename": "MX658 Rev.B-2.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658 Rev.B-2.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658+Rev.B-2.jpg",
       "lastUpdate": "2026-10-10T16:39:11",
       "sha1": "6067ba3699f5ea1c681d48d768ac473a565b1c0d",
       "fileSize": 152135
@@ -16590,7 +16590,7 @@
       "name": "MX658 Rev.B-2.webp",
       "sourceType": "decoder",
       "filename": "MX658 Rev.B-2.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658 Rev.B-2.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658+Rev.B-2.webp",
       "lastUpdate": "2026-10-10T16:39:11",
       "sha1": "88414c091d1c241a9fe61fd2d3e204b3a3f588e5",
       "fileSize": 121826
@@ -16601,7 +16601,7 @@
       "name": "MX658N18 Rev.B-4.jpg",
       "sourceType": "decoder",
       "filename": "MX658N18 Rev.B-4.jpg",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658N18 Rev.B-4.jpg",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658N18+Rev.B-4.jpg",
       "lastUpdate": "2026-10-10T16:39:11",
       "sha1": "74d5e01065aea0193a8292d9796edfbb134dedc0",
       "fileSize": 86898
@@ -16612,7 +16612,7 @@
       "name": "MX658N18 Rev.B-4.webp",
       "sourceType": "decoder",
       "filename": "MX658N18 Rev.B-4.webp",
-      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658N18 Rev.B-4.webp",
+      "link": "https://decoderdb.bidib.org/decoder/145/images/MX658N18+Rev.B-4.webp",
       "lastUpdate": "2026-10-10T16:39:11",
       "sha1": "e160c7749456fc95f3462fe6d59804f10c6595bf",
       "fileSize": 94100
@@ -18317,19 +18317,19 @@
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
       "name": "Leimgruber",
-      "filename": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
-      "link": "https://decoderdb.bidib.org/vehicles/13_257/2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
-      "lastUpdate": "0001-01-01T00:00:00",
-      "sha1": "276b86f64480cccf7a7713c53d19719640b8ba5e",
-      "fileSize": 2852
+      "filename": "Vehicle_13-257_2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
+      "link": "https://decoderdb.bidib.org/vehicles/13_257/Vehicle_13-257_2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
+      "lastUpdate": "2026-12-05T21:15:14",
+      "sha1": "2398410a7e0b3bcc2fbb2b549c36b503a1f90ddc",
+      "fileSize": 2806
     },
     {
       "manufacturerId": 13,
       "manufacturerExtendedId": 257,
       "name": "Schöni",
-      "filename": "0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
-      "link": "https://decoderdb.bidib.org/vehicles/13_257/0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
-      "lastUpdate": "0001-01-01T00:00:00",
+      "filename": "Vehicle_13-257_0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
+      "link": "https://decoderdb.bidib.org/vehicles/13_257/Vehicle_13-257_0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
+      "lastUpdate": "2026-12-02T09:54:57",
       "sha1": "df32302bf9a3fcfeb193e572a1d15395b4bad929",
       "fileSize": 3451
     }
