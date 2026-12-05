@@ -61,13 +61,14 @@ public class RepositoryGenerator(
             var (sha1, size) = vehicleRepository.GetFileInfo(vehicle);
 
             var manufacturerPath = GetManufacturerPath(vehicle.ManufacturerId, vehicle.ManufacturerExtendedId);
+            var link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/{vehicle.SourceFile}",
+                                UriKind.RelativeOrAbsolute);
 
             var vehicleInfo = new VehicleInfo
             {
                 Name = vehicle.Name,
                 FileName = vehicle.SourceFile,
-                Link = new Uri($"{baseUri}/vehicles/{manufacturerPath}/{vehicle.SourceFile}",
-                    UriKind.RelativeOrAbsolute),
+                Link = link,
                 Sha1 = sha1,
                 FileSize = size,
                 ManufacturerId = vehicle.ManufacturerId,
@@ -90,8 +91,10 @@ public class RepositoryGenerator(
                 FunctionCount = vehicle.Functions?.Length ?? 0,
                 ManufacturerId = vehicle.ManufacturerId,
                 ManufacturerExtendedId = vehicle.ManufacturerExtendedId,
-                LastUpdate = vehicle.Version.LastUpdate,
                 LookupKey = vehicle.LookupKey,
+                Link = link,
+                LastUpdate = vehicle.Version.LastUpdate,
+                Sha1 = sha1,
                 FileSize = size
             };
 
