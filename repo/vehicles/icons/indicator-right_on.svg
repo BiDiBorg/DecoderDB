@@ -1,3 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="fill:var(--fi-accent,#f39200);stroke:var(--fi-body,#6c757d)" d="M29 16L18 25v-5H3v-8h15V7z"/>
+  <path fill="#f39200" stroke="#6c757d" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round"
+        d="M29 16L18 25v-5H3v-8h15V7z"/>
 </svg>

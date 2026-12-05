@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="fill:var(--fi-accent,#f2c200);stroke:var(--fi-body,#6c757d)" d="M17 7v18h3a9 9 0 0 0 0-18z"/>
-  <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--fi-accent,#f2c200)" d="M13 10H3M13 16H3M13 22H3"/>
+  <path fill="#f2c200" stroke="#6c757d" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round"
+        d="M17 7v18h3a9 9 0 0 0 0-18z"/>
+  <path fill="none" stroke="#f2c200" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round"
+        d="M13 10H3M13 16H3M13 22H3"/>
 </svg>
