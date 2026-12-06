@@ -11,11 +11,11 @@
     "height": 34.0,
     "image": "Leimgruber.png",
     "functionCount": 6,
-    "lookupKey": "251;3",
+    "lookupKey": "251:34",
     "link": "https://decoderdb.bidib.org/vehicles/13_257/Vehicle_13-257_2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
-    "lastUpdate": "2026-12-05T21:15:14",
-    "sha1": "2398410a7e0b3bcc2fbb2b549c36b503a1f90ddc",
-    "fileSize": 2806
+    "lastUpdate": "2026-12-06T13:25:56",
+    "sha1": "6e4e783413f724c0e6ce4bd232c45dbb3afab365",
+    "fileSize": 2807
   },
   {
     "manufacturerId": 13,
@@ -29,10 +29,10 @@
     "height": 35.6,
     "image": "8909b429-f55f-4fd5-acdf-146a1ededa10.png",
     "functionCount": 8,
-    "lookupKey": "251;1",
+    "lookupKey": "251:1",
     "link": "https://decoderdb.bidib.org/vehicles/13_257/Vehicle_13-257_0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
-    "lastUpdate": "2026-12-02T09:54:57",
-    "sha1": "df32302bf9a3fcfeb193e572a1d15395b4bad929",
+    "lastUpdate": "2026-12-06T13:24:55",
+    "sha1": "106ba3ed623d3bfe5cf00023f6daa7a7def6bb91",
     "fileSize": 3451
   }
 ]

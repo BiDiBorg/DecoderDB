@@ -4210,9 +4210,9 @@
       ],
       "filename": "Firmware_13-257_5.28.json",
       "link": "https://decoderdb.bidib.org/firmware/13_257/Firmware_13-257_5.28.json",
-      "lastUpdate": "2025-08-05T22:44:03",
-      "sha1": "8acc2ad234341c6ecbe225788a4a6b7bcb45308c",
-      "fileSize": 100690
+      "lastUpdate": "2026-12-06T15:01:14",
+      "sha1": "43897bc3221380821a00d79022893dd6a28ded2d",
+      "fileSize": 100681
     },
     {
       "manufacturerId": 13,
@@ -18275,8 +18275,8 @@
       "filename": "light-front_off.svg",
       "link": "https://decoderdb.bidib.org/vehicles/icons/light-front_off.svg",
       "lastUpdate": "0001-01-01T00:00:00",
-      "sha1": "3bbd1c83e9c94569bc2400be508e832c69b416d8",
-      "fileSize": 242
+      "sha1": "1af33405a4c0f4a4690f5c5ab3c625921bc2e31a",
+      "fileSize": 392
     },
     {
       "manufacturerId": 13,
@@ -18319,9 +18319,9 @@
       "name": "Leimgruber",
       "filename": "Vehicle_13-257_2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
       "link": "https://decoderdb.bidib.org/vehicles/13_257/Vehicle_13-257_2aaacd7c-15a7-4515-95e7-5b3f89d0211b.json",
-      "lastUpdate": "2026-12-05T21:15:14",
-      "sha1": "2398410a7e0b3bcc2fbb2b549c36b503a1f90ddc",
-      "fileSize": 2806
+      "lastUpdate": "2026-12-06T13:25:56",
+      "sha1": "6e4e783413f724c0e6ce4bd232c45dbb3afab365",
+      "fileSize": 2807
     },
     {
       "manufacturerId": 13,
@@ -18329,8 +18329,8 @@
       "name": "Schöni",
       "filename": "Vehicle_13-257_0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
       "link": "https://decoderdb.bidib.org/vehicles/13_257/Vehicle_13-257_0585fcda-5ee8-4b52-a9ef-176ec91752cb.json",
-      "lastUpdate": "2026-12-02T09:54:57",
-      "sha1": "df32302bf9a3fcfeb193e572a1d15395b4bad929",
+      "lastUpdate": "2026-12-06T13:24:55",
+      "sha1": "106ba3ed623d3bfe5cf00023f6daa7a7def6bb91",
       "fileSize": 3451
     }
   ]
