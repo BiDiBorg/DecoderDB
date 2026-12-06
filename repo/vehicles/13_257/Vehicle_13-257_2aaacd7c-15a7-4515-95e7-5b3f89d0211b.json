@@ -1,7 +1,7 @@
 {
   "version": {
     "created": "2026-12-01T12:50:14.357Z",
-    "lastUpdate": "2026-12-05T21:15:14.958Z"
+    "lastUpdate": "2026-12-06T13:25:56.770Z"
   },
   "id": "2aaacd7c-15a7-4515-95e7-5b3f89d0211b",
   "manufacturerId": 13,
@@ -15,7 +15,7 @@
   "images": [
     "Leimgruber.png"
   ],
-  "lookupKey": "251;3",
+  "lookupKey": "251:34",
   "functions": [
     {
       "index": 0,
